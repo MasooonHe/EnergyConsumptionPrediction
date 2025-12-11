@@ -1,0 +1,3 @@
+predict是使用chronos进行预测的代码
+timer_forecast是使用timer_forecast进行预测的代码
+metric.txt是定义了一些常见的时序预测评价指标
